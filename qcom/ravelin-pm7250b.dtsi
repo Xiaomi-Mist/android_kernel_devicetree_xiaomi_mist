@@ -145,10 +145,6 @@
 &thermal_zones {
 	socd {
 		cooling-maps {
-			socd_cpu_6_7 {
-				trip = <&socd_trip>;
-			};
-
 			socd_gpu0 {
 				trip = <&socd_trip>;
 				cooling-device = <&msm_gpu 2 2>;
