@@ -34,3 +34,4 @@
 
 #include "radio_cable_det/radio_cable_det.dtsi"
 #include "mist-display.dtsi"
+#include "mist-audio.dtsi"
