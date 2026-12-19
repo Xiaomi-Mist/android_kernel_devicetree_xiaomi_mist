@@ -4,6 +4,14 @@
  * References are resolved against the Mist source tree by label.
  */
 
+&reserved_memory {
+	/* Keep the bootloader framebuffer available for the SDE splash handoff. */
+	splash_region {
+		reg = <0x0 0xb8000000 0x0 0x02b00000>;
+		label = "cont_splash_region";
+	};
+};
+
 &disp_rsc_drv0 {
 	sde_rsc_rpmh {
 		compatible = "qcom,sde-rsc-rpmh";
