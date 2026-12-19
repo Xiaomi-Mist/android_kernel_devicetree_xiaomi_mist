@@ -58,3 +58,4 @@
 	pinctrl-names = "sc853x_pin";
 	pinctrl-0 = <&sc853x_int_default>;
 };
+#include "mist-camera.dtsi"
