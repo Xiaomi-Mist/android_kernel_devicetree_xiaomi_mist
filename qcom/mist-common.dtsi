@@ -63,3 +63,4 @@
 #include "mist-video.dtsi"
 #include "mist-gpu.dtsi"
 #include "mist-fastrpc.dtsi"
+#include "mist-amp.dtsi"
