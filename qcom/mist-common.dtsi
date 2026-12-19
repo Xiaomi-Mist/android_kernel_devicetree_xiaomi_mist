@@ -62,3 +62,4 @@
 #include "mist-wlan.dtsi"
 #include "mist-video.dtsi"
 #include "mist-gpu.dtsi"
+#include "mist-fastrpc.dtsi"
