@@ -4,6 +4,13 @@
  * References are resolved against the Mist source tree by label.
  */
 
+&disp_rsc_drv0 {
+	sde_rsc_rpmh {
+		compatible = "qcom,sde-rsc-rpmh";
+		cell-index = <0>;
+	};
+};
+
 &soc {
 	display_panel_ibb: display_panel_ibb_stub {
 		compatible = "qcom,stub-regulator";
