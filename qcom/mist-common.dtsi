@@ -36,3 +36,25 @@
 #include "mist-display.dtsi"
 #include "mist-audio.dtsi"
 #include "mist-ipa.dtsi"
+
+&tlmm {
+	sc853x_int_default: sc853x_int_default {
+		mux {
+			pins = "gpio28";
+			function = "gpio";
+		};
+
+		config {
+			pins = "gpio28";
+			drive-strength = <2>;
+			bias-pull-up;
+			input-enable;
+		};
+	};
+};
+
+&battery_charger {
+	charge_pump,intr_gpio = <&tlmm 28 GPIO_ACTIVE_HIGH>;
+	pinctrl-names = "sc853x_pin";
+	pinctrl-0 = <&sc853x_int_default>;
+};
