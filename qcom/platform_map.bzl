@@ -589,13 +589,13 @@ _platform_map = {
             {"name": "ravelinp-sg.dtb"},
         ],
         "dtbo_list": [
-            # keep sorted
+            # Keep Mist QRD at vendor DTBO index 4.
             {"name": "ravelin-rumi-overlay.dtbo"},
             {"name": "ravelin-atp-overlay.dtbo"},
             {"name": "ravelin-idp-overlay.dtbo"},
             {"name": "ravelin-idp-wcn3950-amoled-rcm-overlay.dtbo"},
-            {"name": "ravelin-idp-wcn3988-4gb-overlay.dtbo"},
             {"name": "mist-qrd-overlay.dtbo"},
+            {"name": "ravelin-idp-wcn3988-4gb-overlay.dtbo"},
             {"name": "mist-qrd-4gb-overlay.dtbo"},
         ],
     },
