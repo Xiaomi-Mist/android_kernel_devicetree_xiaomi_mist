@@ -175,12 +175,13 @@
 		reg = <0x0 0xe9480000 0x0 0x4C00000>;
 	};
 
-        ramoops_mem: ramoops@80D00000 {
+	/* Use the part of the stock ramoops window outside pVM firmware. */
+	ramoops_mem: ramoops@80e00000 {
 		compatible = "ramoops";
-		reg = <0x0 0x80D00000 0x0 0x00200000>;
+		reg = <0x0 0x80e00000 0x0 0x00100000>;
 		record-size = <0x40000>;
-		pmsg-size = <0x100000>;
-		console-size = <0x80000>;
+		pmsg-size = <0x80000>;
+		console-size = <0x40000>;
 	};
 
 };
