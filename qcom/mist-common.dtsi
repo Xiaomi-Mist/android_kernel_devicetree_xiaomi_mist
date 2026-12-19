@@ -60,3 +60,4 @@
 };
 #include "mist-camera.dtsi"
 #include "mist-wlan.dtsi"
+#include "mist-video.dtsi"
