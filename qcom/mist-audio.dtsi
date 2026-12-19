@@ -4,6 +4,15 @@
  * References are resolved against the Mist source tree by label.
  */
 
+&{/} {
+	aliases {
+		swr0 = "/soc/spf_core_platform/lpass-cdc/wsa-macro@3240000/wsa_swr_master";
+		swr1 = "/soc/spf_core_platform/lpass-cdc/rx-macro@3200000/rx_swr_master";
+		swr2 = "/soc/spf_core_platform/lpass-cdc/va-macro@33F0000/va_swr_master";
+		swr3 = "/soc/spf_core_platform/lpass-cdc/wsa2-macro@31E0000/wsa2_swr_master";
+	};
+};
+
 &slim_msm {
 	ngd@1 {
 		#size-cells = <0x1>;
