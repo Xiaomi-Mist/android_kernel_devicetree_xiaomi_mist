@@ -60,6 +60,17 @@
 		qcom,dsi-default-panel = <&dsi_p19_38_0e_0a_video_dphy>;
 	};
 
+	charge-screen {
+		panel = <&dsi_p19_38_0e_0a_video_dphy
+			 &dsi_p19_38_0e_0a_p11_video_dphy
+			 &dsi_p19_38_0e_0a_p20_video_dphy
+			 &dsi_p19_38_0e_0a_new_p10_video_dphy
+			 &dsi_p19_38_0e_0a_new_p11_video_dphy
+			 &dsi_p19_38_0e_0a_new_p20_video_dphy
+			 &dsi_p19_38_0e_0a_mp_video_dphy
+			 &dsi_p19_virtual_video_dphy>;
+	};
+
 	dsi_panel_pwr_supply_amoled: dsi_panel_pwr_supply_amoled {
 		#address-cells = <0x1>;
 		#size-cells = <0x0>;
